@@ -20,7 +20,7 @@ export function getCv() {
       };
 }
 
-/** Drop a photo at /public/matthew.jpg and the hero uses it instead of the Tally screenshot. */
+/** Drop a photo at /public/matthew.jpg and the hero uses it instead of the project screenshot. */
 export function getPhoto() {
   return inPublic("matthew.jpg") ? asset("/matthew.jpg") : null;
 }

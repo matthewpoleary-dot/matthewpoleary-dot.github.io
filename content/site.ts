@@ -15,16 +15,16 @@ export const person = {
 };
 
 export const hero = {
-  headline: "I build software for a Dublin driving school, and for my own part\u2011time job.",
-  sub: "Computer Science (major) and Business (minor) at Trinity College Dublin. Two summers as a data analysis intern at Unio Wealth Management, a year as a junior analyst in the Trinity Student Managed Fund, and creator of StudyWith.",
+  headline: "I build websites and web apps, including the live site for a Dublin driving school.",
+  sub: "Computer Science (major) and Business (minor) at Trinity College Dublin. Two summers as a data analysis intern at Unio Wealth Management, and creator of StudyWith.",
   status: "Looking for a summer 2027 internship. Available May to September 2027.",
 };
 
 export const stats = [
   { value: "2", label: "Summers as a data analysis intern at Unio Wealth Management" },
-  { value: "1,200+", label: "Organic Google search clicks on the driving school site I built" },
+  { value: "1,300+", label: "Organic Google search clicks on the driving school site I built" },
+  { value: "88,000+", label: "Google search impressions on the driving school site" },
   { value: "90%", label: "Programming Project, my top result at Trinity" },
-  { value: "2:1", label: "Current grade at Trinity" },
 ];
 
 export type Project = {
@@ -40,64 +40,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "tally",
-    name: "Tally",
-    kind: "Creator · Sept 2026 – Present",
-    oneLiner:
-      "A pay tracker for part-time workers in Ireland, built for my own job. Log the week's shifts and it tells you what they're worth and whether you'll hit your savings goal.",
-    detail:
-      "I use it daily. Data access is locked down per user and tested, and every figure its AI assistant quotes is calculated in code, not by the model.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Postgres", "Gemini API"],
-    links: [
-      { label: "Code", href: "https://github.com/matthewpoleary-dot/paytrackingapp" },
-      { label: "Live app", href: "https://paytrackingapp.vercel.app" },
-    ],
-    images: [
-      {
-        src: "/work/tally-month.jpg",
-        alt: "Tally's month view with sample data: an estimated total for three shifts, a week calendar, and a notice that a Sunday was worked with no Sunday rate set.",
-        w: 1170,
-        h: 2180,
-        phone: true,
-      },
-      {
-        src: "/work/tally-ask.jpg",
-        alt: "Tally's Ask tab, with suggested questions such as 'Am I on track?'.",
-        w: 1170,
-        h: 1680,
-        phone: true,
-      },
-    ],
-  },
-  {
-    id: "studywith",
-    name: "StudyWith",
-    kind: "Creator · 2025 – 2026",
-    oneLiner: "An AI tutoring platform for Leaving Cert students. The tutor asks questions instead of giving answers.",
-    detail: "I added product analytics with PostHog and iterated on the tutor across several versions.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Stripe", "PostHog"],
-    links: [
-      { label: "Website", href: "https://studywith.live" },
-      { label: "Code", href: "https://github.com/matthewpoleary-dot/Studywith" },
-    ],
-    images: [
-      {
-        src: "/work/studywith.jpg",
-        alt: "StudyWith's landing page, showing a tutor asking a biology student guiding questions.",
-        w: 2560,
-        h: 1600,
-      },
-    ],
-  },
-  {
     id: "clients",
     name: "The Driving School Dublin",
-    kind: "Developer · 2026 – Present",
+    kind: "Developer, Website and Booking System · 2026 – Present",
     oneLiner:
-      "A booking and payments system for a Dublin driving school, now pre-launch, plus the live marketing site, which has drawn over 1,200 organic Google search clicks.",
+      "Built and maintain the live marketing site for a Dublin driving school, with 1,300+ organic Google search clicks and 88,000+ impressions.",
     detail:
-      "Stripe webhooks are the single source of truth for booking state, and confirmed lessons sync to Google Calendar.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Stripe"],
+      "Set up a contact form (Resend) and WhatsApp, phone and email links that route customer enquiries straight to the owner. Built a booking and payments system (Next.js, Supabase, Stripe) with automatic Google Calendar sync; complete and awaiting rollout.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Stripe", "Resend"],
     links: [
       { label: "Website", href: "https://thedrivingschooldublin.com" },
       { label: "Code", href: "https://github.com/matthewpoleary-dot/TheDrivingSchoolDublin" },
@@ -111,6 +61,28 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    id: "studywith",
+    name: "StudyWith",
+    kind: "Creator, AI-Powered Tutoring Platform · 2025 – 2026",
+    oneLiner:
+      "An AI-powered Socratic tutoring platform for Leaving Cert students (Next.js, Supabase), with an LLM tutor, Sage, designed to guide students to answers rather than give them away.",
+    detail:
+      "Red-teamed Sage with prompt-injection and answer-extraction attempts, refining its guidelines across multiple versions.",
+    stack: ["Next.js", "TypeScript", "Supabase"],
+    links: [
+      { label: "Website", href: "https://studywith.live" },
+      { label: "Code", href: "https://github.com/matthewpoleary-dot/Studywith" },
+    ],
+    images: [
+      {
+        src: "/work/studywith.jpg",
+        alt: "StudyWith's landing page, showing a tutor asking a biology student guiding questions.",
+        w: 2560,
+        h: 1600,
+      },
+    ],
+  },
 ];
 
 export const experience = [
@@ -118,13 +90,30 @@ export const experience = [
     when: "Summers 2025, 2026",
     role: "Data Analysis Intern",
     org: "Unio Wealth Management",
-    did: "Cleansed and validated about 6,000 records, using SQL to find and fix data quality issues. Helped move pension payroll from paper to electronic processing, saving the finance department hours of manual work. Returned for a second summer.",
+    did: [
+      "Piloted Microsoft Teams AI features with financial advisers, setting up test calls and gathering feedback via Google Forms to assess strengths and weaknesses.",
+      "Manually cleansed client address records mis-parsed in a Salesforce data migration, where SQL queries alone could not reliably fix them.",
+      "Revised and mail-merged letters to ~6,000 pensioners explaining the switch to electronic payslips and where to get help.",
+    ],
+  },
+];
+
+export const otherWork = [
+  {
+    when: "Aug 2024 – Present",
+    role: "Bartender",
+    org: "The Dropping Well, Rody Boland's & The Swan Bar",
+    did: [
+      "Serve high volumes of customers under pressure in busy Dublin bars, handling cash accurately and resolving complaints calmly as part of small teams.",
+    ],
   },
   {
-    when: "Sept 2025 – May 2026",
-    role: "Junior Analyst, Financial Banks",
-    org: "Trinity Student Managed Fund",
-    did: "Equity research on listed financial-sector banks for a student-run investment fund.",
+    when: "Oct 2025 – Jan 2026",
+    role: "Educator",
+    org: "Lululemon (Christmas contract)",
+    did: [
+      "Welcomed and advised customers on the shop floor through the peak Christmas season, building rapport to help them find the right products.",
+    ],
   },
 ];
 
@@ -133,7 +122,9 @@ export const education = [
     when: "2024 – 2028 (expected)",
     title: "BA Computer Science (Major) and Business (Minor)",
     place: "Trinity College Dublin",
-    lines: ["Current grade 2:1. Top results: Programming Project 90%, Information Management 80%, Programming II 73%."],
+    lines: [
+      "2.1 to date, on track for a First this year. Top results: Programming Project 90%, Information Management 80%, Programming II 73%.",
+    ],
   },
   {
     when: "2018 – 2024",
@@ -141,7 +132,7 @@ export const education = [
     place: "St Conleth's College",
     lines: [
       "H1s in French, Spanish and Biology, H2 in Maths. John Kelly Award for Spanish.",
-      "Head Boy and Senior Cup Rugby Captain.",
+      "School Vice-Captain (School Council) and Senior Cup Rugby Captain.",
     ],
   },
 ];
@@ -150,29 +141,27 @@ export const education = [
 export const skills = [
   {
     group: "Languages",
-    items: ["Java", "TypeScript", "SQL", "ARM Assembly", "Haskell", "Prolog", "C (basic)", "Python (learning)"],
+    items: ["Java", "TypeScript", "SQL", "ARM Assembly", "Haskell", "Prolog", "C (basic)", "Python"],
   },
   {
     group: "Computer science",
-    items: [
-      "Data structures and algorithms",
-      "Relational database design",
-      "Automated testing",
-      "Access control and data security",
-    ],
+    items: ["Data structures and algorithms", "Relational database design"],
   },
   {
     group: "Web and cloud",
-    items: ["React", "Next.js", "Node.js", "Tailwind CSS", "Postgres", "Supabase", "AWS", "Vercel"],
+    items: ["React", "Next.js", "Node.js", "Tailwind CSS", "Postgres", "Supabase", "Vercel"],
   },
   {
     group: "APIs and tools",
-    items: ["Git", "Stripe", "PostHog", "Anthropic API", "Gemini and Groq APIs", "Claude Code", "Codex", "Excel"],
+    items: ["Git", "Stripe", "Anthropic API", "Gemini and Groq APIs", "Claude Code", "Codex", "Excel"],
   },
 ];
 
 export const toolbox = [
-  { k: "Business", v: "Excel modelling, PowerPoint, data cleansing, equity research" },
-  { k: "Languages", v: "English, French, Spanish, Irish" },
-  { k: "Outside work", v: "Running, golf, padel, rugby, chess, Classics, travelling" },
+  { k: "Business", v: "Excel, PowerPoint, Salesforce, data cleansing and validation, user feedback analysis" },
+  { k: "Languages", v: "English (native); French and Spanish (intermediate)" },
+  {
+    k: "Outside work",
+    v: "Ran the 2025 Dublin Marathon, raising €1,500+ for the Irish Cancer Society. Gym, padel, chess and travel.",
+  },
 ];

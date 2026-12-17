@@ -36,7 +36,7 @@ Every fact on the site lives in [`content/site.ts`](content/site.ts): hero copy,
 
 - Next.js App Router, TypeScript, Tailwind CSS v4, Geist Sans and Geist Mono. No animation library: scroll reveals use one IntersectionObserver and CSS.
 - Dark by default, with a light theme toggle (remembered per visitor).
-- `public/work/`: project screenshots. Tally's come from the seeded test data in its own repo; the driving school and StudyWith shots are their public landing pages.
+- `public/work/`: project screenshots. The driving school and StudyWith shots are their public landing pages.
 - `app/`: layout and metadata, Open Graph image, robots, sitemap, favicon.
 - `components/`: one file per section (header, hero, projects, experience, contact).
 - Respects `prefers-reduced-motion`. Checked with axe in both themes.

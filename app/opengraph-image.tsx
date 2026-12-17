@@ -27,7 +27,7 @@ export default function OG() {
         style={{ display: "flex", flexDirection: "column", fontSize: 34, color: "#4a473d", fontFamily: "sans-serif" }}
       >
         <span>Computer Science and Business, Trinity College Dublin</span>
-        <span style={{ marginTop: 12 }}>Looking for a summer 2027 internship in business or technology</span>
+        <span style={{ marginTop: 12 }}>Looking for a summer 2027 internship</span>
       </div>
     </div>,
     size,

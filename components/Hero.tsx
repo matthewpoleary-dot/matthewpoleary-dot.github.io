@@ -43,7 +43,7 @@ export default function Hero({ cv, photo }: { cv: Cv; photo: string | null }) {
                 className="aspect-square w-32 rounded-2xl sm:w-44 md:ml-auto md:w-full md:max-w-[22.5rem] object-cover shadow-[0_30px_80px_-30px_rgb(0_0_0/0.6)] md:mr-0"
               />
             ) : (
-              <figure className="relative pb-10 pr-6 sm:pr-10">
+              <figure>
                 <Image
                   src={asset("/work/driving-school.jpg")}
                   alt="The Driving School Dublin website, which I built and maintain for a client."
@@ -53,16 +53,7 @@ export default function Hero({ cv, photo }: { cv: Cv; photo: string | null }) {
                   sizes="(min-width: 768px) 440px, 90vw"
                   className="w-full rounded-xl border border-rule"
                 />
-                <Image
-                  src={asset("/work/tally-month.jpg")}
-                  alt="Tally, the pay tracker I built for my part-time job, with sample data."
-                  width={1170}
-                  height={2180}
-                  priority
-                  sizes="(min-width: 768px) 150px, 36vw"
-                  className="absolute bottom-0 right-0 aspect-[1170/1700] w-[36%] rounded-[1.25rem] border border-rule object-cover object-top shadow-[0_24px_60px_-20px_rgb(0_0_0/0.7)]"
-                />
-                <figcaption className="label mt-3 pr-[40%]">Client site, and Tally with sample data</figcaption>
+                <figcaption className="label mt-3">The Driving School Dublin, a client site I built</figcaption>
               </figure>
             )}
           </div>

@@ -11,8 +11,7 @@ export default function Contact({ cv }: { cv: Cv }) {
           Contact
         </h2>
         <p data-reveal className="mt-5 max-w-xl text-lg leading-relaxed text-ink-2">
-          I&apos;m looking for a summer 2027 internship in business or technology. Email is the quickest way to reach
-          me.
+          I&apos;m looking for a summer 2027 internship. Email is the quickest way to reach me.
         </p>
 
         <a

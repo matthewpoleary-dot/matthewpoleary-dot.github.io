@@ -9,7 +9,7 @@ const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", dis
 
 const title = "Matthew O'Leary · Computer Science & Business, Trinity College Dublin";
 const description =
-  "Third-year Computer Science and Business student at Trinity College Dublin. Builds software for real businesses, with experience in data analysis and equity research. Looking for summer 2027 internships across business and technology.";
+  "Computer Science and Business student at Trinity College Dublin. Builds websites and web apps, and spent two summers as a data analysis intern. Looking for a summer 2027 internship.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -60,14 +60,7 @@ const jsonLd = {
   alumniOf: { "@type": "CollegeOrUniversity", name: "Trinity College Dublin" },
   address: { "@type": "PostalAddress", addressLocality: "Dublin", addressCountry: "IE" },
   sameAs: [person.linkedin, person.github],
-  knowsAbout: [
-    "Financial reporting",
-    "Data analysis",
-    "SQL",
-    "Software development",
-    "Equity research",
-    "Product development",
-  ],
+  knowsAbout: ["Data analysis", "SQL", "Web development"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

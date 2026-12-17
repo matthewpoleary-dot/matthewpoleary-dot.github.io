@@ -1,4 +1,4 @@
-import { education, experience, toolbox } from "@/content/site";
+import { education, experience, otherWork, toolbox } from "@/content/site";
 
 type Row = { when: string; title: string; sub: string; lines: string[] };
 
@@ -31,10 +31,16 @@ export default function Experience() {
   return (
     <div className="mt-12 grid gap-14 lg:grid-cols-12">
       <div className="lg:col-span-7">
-        <List
-          label="Work"
-          rows={experience.map((e) => ({ when: e.when, title: e.role, sub: e.org, lines: [e.did] }))}
-        />
+        <div className="space-y-12">
+          <List
+            label="Work"
+            rows={experience.map((e) => ({ when: e.when, title: e.role, sub: e.org, lines: e.did }))}
+          />
+          <List
+            label="Other work"
+            rows={otherWork.map((e) => ({ when: e.when, title: e.role, sub: e.org, lines: e.did }))}
+          />
+        </div>
       </div>
 
       <div className="space-y-12 lg:col-span-5">
