@@ -15,8 +15,9 @@ export const person = {
 };
 
 export const hero = {
-  headline: "Technology, data and business.",
-  sub: "Computer Science (major) and Business (minor) at Trinity College Dublin. Two summers as a data analysis intern at Unio Wealth Management, and creator of StudyWith.",
+  headline:
+    "Computer Science and Business student at Trinity College Dublin, focused on technology, data and business.",
+  sub: "Two summers as a data analysis intern at Unio Wealth Management, and creator of StudyWith.",
   status: "Looking for a summer 2027 internship. Available May to September 2027.",
 };
 
