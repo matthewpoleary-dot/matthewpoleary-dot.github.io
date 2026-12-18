@@ -38,8 +38,16 @@ export const metadata: Metadata = {
     locale: "en_IE",
     firstName: "Matthew",
     lastName: "O'Leary",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Matthew O'Leary, Computer Science and Business student at Trinity College Dublin",
+      },
+    ],
   },
-  twitter: { card: "summary_large_image", title, description },
+  twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
   robots: { index: true, follow: true },
 };
 
